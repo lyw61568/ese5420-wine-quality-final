@@ -1,0 +1,5 @@
+{
+  "frozen_protocol_sha256": "67fba72ae07c7d727000d5bfc9bc208e2d5735d0eca24043a6691045428cfea8",
+  "predictions_sha256": "ddd9ae5e0fcafb093ac8421cf417480186bd2f4d8100d65795e1ba20c4306249",
+  "note": "First final predictions cached; subsequent evaluation commands reuse this file."
+}

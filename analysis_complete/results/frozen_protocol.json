@@ -1,0 +1,70 @@
+{
+  "seed": 20261109,
+  "target": "quality >= 6",
+  "threshold": 0.5,
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "inner_seed": "SEED + one-based outer fold",
+  "C_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "RF_grid": {
+    "max_features": [
+      "sqrt",
+      0.5,
+      1.0
+    ],
+    "min_samples_leaf": [
+      1,
+      3,
+      5,
+      10
+    ]
+  },
+  "RF_trees": 300,
+  "learning_fractions": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "learning_subsets": "nested class-stratified prefixes",
+  "selected_parameters": {
+    "Majority": {},
+    "LR": {
+      "logistic__C": 0.01
+    },
+    "RF": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    }
+  },
+  "bootstrap_replicates": 20000,
+  "permutation": "exact two-sided within-wine prediction swaps; binomial discordant-count implementation",
+  "data": {
+    "raw_n": 1599,
+    "duplicates_removed": 240,
+    "unique_n": 1359,
+    "positive_n": 719,
+    "positive_share": 0.52906548933039,
+    "train_n": 1087,
+    "test_n": 272,
+    "data_sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e"
+  },
+  "status": "Model choices frozen before evaluating the reserved test partition",
+  "versions": {
+    "python": "3.14.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}

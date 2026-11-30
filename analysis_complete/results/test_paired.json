@@ -1,0 +1,14 @@
+{
+  "stage": "test",
+  "n": 272,
+  "gap_LR_minus_RF": 0.03308823529411765,
+  "ci_low": -0.014705882352941176,
+  "ci_high": 0.08088235294117647,
+  "permutation_p": 0.23269319190831084,
+  "both_correct": 179,
+  "LR_only_correct": 18,
+  "RF_only_correct": 27,
+  "both_wrong": 48,
+  "discordant_n": 45,
+  "inference_scope": "Fixed fitted models; validation additionally has overlapping training folds, so validation inference is descriptive."
+}
